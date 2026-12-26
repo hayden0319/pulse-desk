@@ -6,6 +6,8 @@
 
 面向自有号码与自有接口联调的短信请求 Web 控制台
 
+### 🌐 [立即访问：pulse-desk-two.vercel.app](https://pulse-desk-two.vercel.app/)
+
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-3.1-000000?logo=flask&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-内置-003B57?logo=sqlite&logoColor=white)
@@ -61,6 +63,8 @@ flowchart LR
 ---
 
 ## 界面一览
+
+> 在线体验：[https://pulse-desk-two.vercel.app](https://pulse-desk-two.vercel.app/)
 
 ### 控制台 · 运行中
 
